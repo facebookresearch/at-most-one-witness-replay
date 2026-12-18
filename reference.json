@@ -1,0 +1,10 @@
+{
+  "auxiliaries": 2,
+  "clauses": 68,
+  "direct_conflicts": 32,
+  "legal_assignments": 19,
+  "opposite_units": 121,
+  "pairs": 153,
+  "possible_type_multisets": 1562275,
+  "recorded_lower_bound": 68
+}
